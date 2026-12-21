@@ -13,4 +13,6 @@ This is a 555 LED chaser that flashes 10 leds in a sequence. It is fully custom 
 -1 555 timer
 -1 4017 io expander
 -1 50k ohm potentiometer
+-PCB
+-...
 
