@@ -8,11 +8,18 @@ This is a 555 LED chaser that flashes 10 leds in a sequence. It is fully custom 
 
 ### Bill of Materials
 
--10 leds
--1 470 ohm resistor
--1 555 timer
--1 4017 io expander
--1 50k ohm potentiometer
--PCB
+| Designator | Footprint | Quantity | Value | Total (USD) |
+| :--- | :--- | :---: | :--- | :---: |
+| C2 | `CP_Radial_D5.0mm_P2.00mm` | 1 | 0.01uF | $0.20 |
+| C3 | `C_Disc_D7.5mm_W2.5mm_P5.00mm` | 1 | 1uF | $0.35 |
+| D1–D10 | `LED_D3.0mm` | 10 | LED | $1.60 |
+| J1 | `PinHeader_1x02_P2.54mm_Vertical` | 1 | Conn_01x02_Socket | $0.25 |
+| R1 | `R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` | 1 | 1k | $0.10 |
+| R2 | `R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` | 1 | 470 | $0.10 |
+| RV1 | `Potentiometer_Vishay_T93YA_Vertical` | 1 | 50k | $2.19 |
+| U1 | `DIP-8_W7.62mm` | 1 | NE555P | $0.59 |
+| U2 | `N16` | 1 | 4017 | $1.39 |
+| PCB | Custom Ornament | 5 | Bare PCB Manufacturing and Shipping | $5.30 |
+
 
 
