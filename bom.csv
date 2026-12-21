@@ -8,4 +8,4 @@ R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,470,$0.10,Est. 470 ohm 1/4
 RV1,Potentiometer_Vishay_T93YA_Vertical,1,50k,$2.19,DigiKey live: T93YA503KT20 (T93YB503KT20 is $1.85 in stock)
 U1,DIP-8_W7.62mm,1,NE555P,$0.59,DigiKey live: TI NE555P
 U2,N16,1,4017,$1.39,DigiKey live: TI CD4017BE
-PCB,Custom Ornament (under 100x100mm),5,Bare PCB Manufacturing,$2.00,Est. JLCPCB/PCBWay promo price for 5 boardsGITHUB Game links:
+PCB,Custom Ornament (under 100x100mm),5,Bare PCB Manufacturing,$2.00,Est. JLCPCB/PCBWay promo price for 5 boards
