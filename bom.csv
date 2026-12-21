@@ -8,4 +8,4 @@ R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,470,$0.10
 RV1,Potentiometer_Vishay_T93YA_Vertical,1,50k,$2.19
 U1,DIP-8_W7.62mm,1,NE555P,$0.59
 U2,N16,1,4017,$1.39
-PCB,Custom Ornament (under 100x100mm),5,Bare PCB Manufacturing+Shipping,$5.30
+PCB,Custom Ornament,5,Bare PCB Manufacturing+Shipping,$5.30
