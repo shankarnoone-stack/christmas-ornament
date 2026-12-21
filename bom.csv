@@ -1,4 +1,4 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #,Unit Price (USD),Total (USD),Notes
+﻿Designator,Footprint,Quantity,Value,Unit Price (USD),Total (USD),Notes
 C2,CP_Radial_D5.0mm_P2.00mm,1,0.01uf,,$0.20,$0.20,Est. radial capacitor (10nF)
 C3,C_Disc_D7.5mm_W2.5mm_P5.00mm,1,1uf,,$0.35,$0.35,Est. ceramic disc capacitor (1uF)
 "D1, D10, D2, D3, D4, D5, D6, D7, D8, D9",LED_D3.0mm,10,LED,,$0.16,$1.60,DigiKey live: 3mm T/H LED (e.g. 151031VS06000)
